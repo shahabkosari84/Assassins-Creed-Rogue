@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#08090b">
+<meta name="description" content="پرونده‌ای سینمایی درباره Assassin's Creed Rogue؛ داستان شی کورمک، شکاف میان اساسین‌ها و تمپلارها و نبرد بر سر حقیقت.">
+<title>ROGUE — The Creed Is a Lie?</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<div class="noise"></div><div class="scanlines"></div><canvas id="particles"></canvas>
+<div class="progress"><i id="progressBar"></i></div>
+<header class="topbar">
+ <a class="brand" href="#home"><img src="rogue_01.webp" alt="نشان سرخ روگ"><span>DINOWEB <b>ARCHIVE</b></span></a>
+ <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو"><span></span><span></span></button>
+ <nav id="mainNav"><a href="#story">روایت</a><a href="#characters">شخصیت‌ها</a><a href="#world">جهان بازی</a><a href="#arsenal">میراث روگ</a><a href="#timeline">خط زمانی</a></nav>
+ <button class="sound-btn" id="soundToggle"><span class="sound-dot"></span><span id="soundLabel">صدای محیط: خاموش</span></button>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="hero-backdrop"></div><div class="hero-vignette"></div>
+ <div class="hero-copy">
+  <p class="eyebrow"><span></span> پرونده شماره ۱۷۵۶ / اقیانوس اطلس شمالی</p>
+  <h1><span>ASSASSIN’S</span><strong>ROGUE</strong></h1>
+  <p class="hero-sub">وقتی ایمان ترک برمی‌دارد،<br><em>شکارچی می‌تواند به شکار تبدیل شود.</em></p>
+  <div class="hero-actions"><a class="primary-btn" href="#story">ورود به پرونده <b>↙</b></a><a class="text-btn" href="#manifesto">خواندن هشدار محرمانه</a></div>
+ </div>
+ <div class="hero-mark"><img src="rogue_01.webp" alt="نشان Assassin's Creed Rogue"></div>
+ <div class="hero-bottom"><span>۴۷° شمالی — اقیانوس اطلس</span><span>SCROLL TO DESCEND <b>↓</b></span><span>سال ۱۷۵۶</span></div>
+ <div class="vertical-label">THE HUNT HAS CHANGED SIDES</div>
+</section>
+<section class="manifesto section-pad" id="manifesto">
+ <div class="section-index">۰۰ / هشدار</div><div class="manifesto-content reveal">
+ <p class="eyebrow red">پرونده محرمانه — فقط برای چشمان مطلع</p>
+ <h2>همیشه حق با <em>آن‌هایی نیست</em><br>که نام آزادی را فریاد می‌زنند.</h2>
+ <p>تاریخ را فاتحان می‌نویسند؛ اما حقیقت، گاهی در میان خاکسترِ باورهای قدیمی زنده می‌ماند. در <b>Assassin’s Creed Rogue</b> داستان از زاویه‌ای روایت می‌شود که کمتر انتظارش را داری: از نگاه کسی که روزی در صف اساسین‌ها ایستاده بود و روزی دیگر، همان صف را در برابر خود دید.</p>
+ <div class="red-line"></div><small>هشدار: بخش‌های بعدی، داستان بازی را با جزئیات روایت می‌کنند.</small>
+ </div><div class="manifesto-stamp">CLASSIFIED<br><b>1756</b></div>
+</section>
+<section class="story section-pad" id="story">
+ <div class="section-heading reveal"><div><span class="eyebrow">۰۱ / سقوط یک ایمان</span><h2>روایت <em>شی کورمک</em></h2></div><p>از یک مأموریت به‌ظاهر ساده تا جنگی که مرز میان قهرمان و دشمن را محو می‌کند.</p></div>
+ <div class="story-feature reveal"><img src="rogue_02.webp" alt="شی کورمک در سایه"><div class="feature-caption"><span>THE MAN WHO WALKED AWAY</span><b>یک انتخاب، دو جهان</b></div></div>
+ <div class="story-prose">
+  <article class="chapter reveal"><span class="chapter-no">I</span><div><h3>برادری، پیش از شک</h3><p>شی پاتریک کورمک، دریانوردی جوان و عضوی از محفل اساسین‌ها در آمریکای شمالی است. او زیر نظر آکیلیز داونپورت آموزش می‌بیند و در کنار دوستانش، از جمله لیام اوبرایان، مأموریت‌هایی را علیه تمپلارها دنبال می‌کند. شی جسور است، شوخ‌طبعی تندی دارد و به برادری باور دارد؛ اما پرسش‌هایش درباره روش‌های محفل، همیشه بی‌پاسخ می‌مانند.</p><p>در آغاز، جهان برای او ساده به نظر می‌رسد: اساسین‌ها نگهبان آزادی‌اند و تمپلارها در پی سلطه. مأموریت‌ها این تصویر را تقویت می‌کنند؛ تا زمانی که یک اثر باستانی، همه‌چیز را به لرزه درمی‌آورد.</p></div></article>
+  <article class="chapter reveal"><span class="chapter-no">II</span><div><h3>لیسبون؛ لحظه‌ای که زمین لرزید</h3><p>ردیابی یک شیء تمدن نخستین، شی را به لیسبون می‌کشاند. او مأمور می‌شود قطعه‌ای باستانی را از معبدی زیرزمینی بازیابی کند. اما فعال‌شدن سازوکار آن، زمین‌لرزه‌ای ویرانگر را رقم می‌زند و شهر در آشوب فرو می‌رود.</p><p>شی از آنچه رخ داده وحشت‌زده است. او درمی‌یابد که دست‌کاری این آثار می‌تواند پیامدهایی فراتر از درک انسان داشته باشد. وقتی به محفل بازمی‌گردد، انتظار دارد هشدارش جدی گرفته شود؛ اما پاسخ رهبران، او را بیشتر از خود فاجعه می‌ترساند.</p></div></article>
+  <article class="chapter reveal"><span class="chapter-no">III</span><div><h3>گسستن از محفل</h3><p>شی از آکیلیز می‌خواهد جست‌وجوی آثار خطرناک متوقف شود. اختلاف بالا می‌گیرد و او احساس می‌کند جان مردم در برابر تعصب و جاه‌طلبی محفل بی‌اهمیت شمرده شده است. تصمیم می‌گیرد دفترچه و اطلاعات مأموریت‌ها را ترک کند و از این مسیر فاصله بگیرد.</p><p>اما خروج از برادری به معنای آزادی فوری نیست. گذشته او را رها نمی‌کند و کسانی که زمانی هم‌رزمانش بودند، حالا او را تهدیدی برای اسرار خود می‌دانند. شی زخمی و تنها، از نیویورک می‌گریزد.</p></div></article>
+  <article class="chapter reveal"><span class="chapter-no">IV</span><div><h3>نجات‌یافته در میان دشمنان</h3><p>شی پس از نجات‌یافتن به دست کریستوفر گِیست، با سرهنگ جورج مونرو آشنا می‌شود؛ تمپلاری که نظم و امنیت را راهی برای جلوگیری از فاجعه می‌داند. مونرو به شی فرصت می‌دهد تا زندگی تازه‌ای بسازد و از توانایی‌هایش برای محافظت از مردم استفاده کند.</p><p>شی به‌تدریج درمی‌یابد که تمپلارها نیز انسان‌هایی با انگیزه‌ها و تناقض‌های خود هستند. او به محفل تمپلارها می‌پیوندد؛ نه لزوماً چون همه باورهایشان را پذیرفته، بلکه چون تهدیدی را می‌بیند که فکر می‌کند باید متوقف شود.</p></div></article>
+  <article class="chapter reveal"><span class="chapter-no">V</span><div><h3>شکارچی در لباس شکار</h3><p>اکنون شی با شناختی که از روش‌ها و مخفیگاه‌های اساسین‌ها دارد، علیه شبکه پیشین خود فعالیت می‌کند. تعقیب‌ها، رویارویی‌ها و مأموریت‌ها او را به چهره‌ای هراس‌انگیز برای دشمنانش تبدیل می‌کنند. بااین‌حال، هر پیروزی بهای خودش را دارد: دوستی‌های قدیمی از هم می‌پاشند و خاطرات گذشته، سنگین‌تر می‌شوند.</p><p>او در مسیرش با چهره‌هایی روبه‌رو می‌شود که گذشته و آینده مجموعه را به هم پیوند می‌دهند؛ از جمله هایتم کنوی و دیگر اعضای محفل تمپلارها. روایت بازی نشان می‌دهد که جنگ دو گروه، تنها نبردی سیاه و سفید نیست.</p></div></article>
+  <article class="chapter reveal"><span class="chapter-no">VI</span><div><h3>پایان یک تعقیب، آغاز یک زخم</h3><p>در واپسین بخش داستان، مسیر شی با دوستان سابقش تلاقی می‌کند و انتخاب‌هایش به نقطه‌ای بی‌بازگشت می‌رسند. او مأموریت خود را ادامه می‌دهد، اما پیروزی برایش ساده یا بی‌هزینه نیست. خاطره برادری قدیمی، در کنار باور تازه‌اش باقی می‌ماند.</p><p><b>Rogue</b> پایان قطعی جدال اساسین‌ها و تمپلارها نیست؛ بلکه یادآوری می‌کند که هر طرف، روایت خودش را از عدالت دارد و حقیقت همیشه به‌آسانی در اختیار قهرمان داستان قرار نمی‌گیرد.</p></div></article>
+ </div>
+</section>
+<section class="quote-band"><div class="quote-bg"></div><div class="quote-inner reveal"><span>«</span><h2>گاهی برای متوقف‌کردن یک فاجعه،<br>باید از تمام چیزهایی که می‌شناسی عبور کنی.</h2><small>— برداشت آزاد از مضمون داستان روگ</small></div></section>
+<section class="characters section-pad" id="characters">
+ <div class="section-heading reveal"><div><span class="eyebrow">۰۲ / چهره‌های میدان نبرد</span><h2>آدم‌ها، <em>نه نمادها</em></h2></div><p>هر شخصیت، حقیقت را از پنجره‌ای متفاوت می‌بیند.</p></div>
+ <div class="character-grid">
+  <article class="character-card tall reveal"><img src="rogue_03.webp" alt="شی کورمک"><div class="char-overlay"><span>THE RENEGADE</span><h3>شی پاتریک کورمک</h3><p>اساسین سابقی که پس از فاجعه لیسبون، مسیرش را تغییر می‌دهد. قهرمان یا خائن؟ پاسخ به زاویه نگاه بستگی دارد.</p></div></article>
+  <article class="character-card reveal"><img src="rogue_07.webp" alt="چهره‌ای از دنیای روگ"><div class="char-overlay"><span>THE MENTOR</span><h3>آکیلیز داونپورت</h3><p>استاد محفل اساسین‌ها؛ مردی با تجربه، غرور و تصمیم‌هایی که پیامدهای بزرگی دارند.</p></div></article>
+  <article class="character-card reveal"><img src="rogue_06.webp" alt="دریانورد"><div class="char-overlay"><span>THE ALLY</span><h3>لیام اوبرایان</h3><p>دوست و هم‌رزمی قدیمی شی؛ پیوندی که در میانه جنگ، معنای تازه‌ای پیدا می‌کند.</p></div></article>
+  <article class="character-card reveal"><img src="rogue_08.webp" alt="کشتی در آب‌های یخ‌زده"><div class="char-overlay"><span>THE TEMPLAR</span><h3>جورج مونرو</h3><p>افسری تمپلار که باور دارد نظم می‌تواند از تکرار فجایع جلوگیری کند و در زندگی شی نقشی تعیین‌کننده دارد.</p></div></article>
+ </div>
+ <div class="supporting-cast reveal"><div><b>کریستوفر گِیست</b><span>تمپلاری که شی را از مرگ نجات می‌دهد و راه تازه‌ای پیش پایش می‌گذارد.</span></div><div><b>هایتم کنوی</b><span>رهبر بانفوذ تمپلارها؛ پیوندی مهم میان روگ و روایت‌های دیگر مجموعه.</span></div><div><b>لِوِلین</b><span>یکی از چهره‌های محفل اساسین‌ها در آمریکای شمالی.</span></div></div>
+</section>
+<section class="world section-pad" id="world">
+ <div class="section-heading reveal"><div><span class="eyebrow">۰۳ / سرزمین‌های روگ</span><h2>جهانی میان <em>یخ و آتش</em></h2></div><p>اقیانوس اطلس شمالی، رودخانه‌ها و خیابان‌های نیویورک؛ جهان بازی فقط پس‌زمینه نیست، بخشی از روایت است.</p></div>
+ <div class="world-grid">
+  <article class="world-card wide reveal"><img src="rogue_04.webp" alt="کشتی با بادبان‌های سرخ در دریا"><div><span>THE NORTH ATLANTIC</span><h3>اقیانوس اطلس شمالی</h3><p>آب‌های سرد، مه سنگین و مسیرهای دریایی خطرناک. کشتی مورریگان خانه متحرک شی است؛ جایی برای سفر، اکتشاف و رویارویی با ناوگان‌های دشمن.</p></div></article>
+  <article class="world-card reveal"><img src="rogue_05.webp" alt="یخچال‌های عظیم"><div><span>THE RIVER VALLEY</span><h3>دره رودخانه</h3><p>منطقه‌ای گسترده با آبراه‌ها، جنگل‌ها و سکونتگاه‌هایی که سفر در آن‌ها، حس ماجراجویی و کشف را تقویت می‌کند.</p></div></article>
+  <article class="world-card reveal"><img src="rogue_08.webp" alt="کشتی در گذرگاه یخی"><div><span>THE FROZEN FRONTIER</span><h3>مرز یخ‌زده</h3><p>منظره‌ای سخت و سرد که در آن دریا، یخ و طوفان به بخشی از چالش اکتشاف تبدیل می‌شوند.</p></div></article>
+  <article class="world-card wide reveal"><img src="rogue_07.webp" alt="نمای شهر از فراز بام‌ها"><div><span>NEW YORK</span><h3>نیویورکِ قرن هجدهم</h3><p>شهری در حال دگرگونی؛ خیابان‌ها، اسکله‌ها و ساختمان‌هایش فضایی برای تعقیب، نفوذ و کشف رازها فراهم می‌کنند. معماری بازی برداشتی هنری از آمریکای دوران استعمار است.</p></div></article>
+ </div>
+</section>
+<section class="arsenal section-pad" id="arsenal">
+ <div class="section-heading reveal"><div><span class="eyebrow">۰۴ / ابزارها و شیوه‌ها</span><h2>هنرِ <em>شکار</em></h2></div><p>روگ با تغییر زاویه دید، ابزارهای آشنای مجموعه را به بخشی از تجربه تعقیب و گریز تبدیل می‌کند.</p></div>
+ <div class="arsenal-grid">
+  <div class="arsenal-item reveal"><i>01</i><div><h3>مورریگان؛ خانه‌ای روی آب</h3><p>کشتی اختصاصی شی، مرکز سفرهای دریایی و یکی از مهم‌ترین تفاوت‌های تجربه روگ است. ارتقا و آماده‌سازی آن، در مسیر اکتشاف و نبرد دریایی نقش دارد.</p></div></div>
+  <div class="arsenal-item reveal"><i>02</i><div><h3>دید عقابی و ردیابی</h3><p>توانایی‌های دید و ردیابی به شی کمک می‌کنند محیط را بخواند، نشانه‌ها را دنبال کند و حضور تهدیدها را تشخیص دهد.</p></div></div>
+  <div class="arsenal-item reveal"><i>03</i><div><h3>تعقیب معکوس</h3><p>یکی از ایده‌های محوری بازی این است که شی فقط شکارچی نیست؛ اساسین‌های دشمن نیز می‌توانند از سایه‌ها او را غافلگیر کنند. بازیکن باید محیط را با دقت بیشتری بررسی کند.</p></div></div>
+  <div class="arsenal-item reveal"><i>04</i><div><h3>نبرد دریایی و اکتشاف</h3><p>سفر با مورریگان، درگیری با کشتی‌ها، جمع‌آوری منابع و کشف نقاط ناشناخته، ریتمی متفاوت به ماجراجویی می‌دهد.</p></div></div>
+ </div>
+</section>
+<section class="timeline section-pad" id="timeline">
+ <div class="section-heading reveal"><div><span class="eyebrow">۰۵ / اسناد زمانی</span><h2>ردپای <em>رویدادها</em></h2></div><p>روایت بازی در بستر سده هجدهم و جنگ‌های استعماری آمریکای شمالی جریان دارد.</p></div>
+ <div class="timeline-track">
+  <div class="time-node reveal"><b>۱۷۵۲</b><span></span><div><h3>آغاز مسیر شی</h3><p>شی در محفل اساسین‌ها فعالیت می‌کند و مأموریت‌هایش او را به جست‌وجوی آثار تمدن نخستین می‌کشاند.</p></div></div>
+  <div class="time-node reveal"><b>۱۷۵۴</b><span></span><div><h3>فاجعه لیسبون</h3><p>رخداد ویرانگر لیسبون، نقطه چرخش داستان و آغاز تردید عمیق شی درباره تصمیم‌های محفل است.</p></div></div>
+  <div class="time-node reveal"><b>۱۷۵۵</b><span></span><div><h3>تغییر جبهه</h3><p>شی با تمپلارها همراه می‌شود و علیه شبکه‌ای که زمانی عضوش بود، قرار می‌گیرد.</p></div></div>
+  <div class="time-node reveal"><b>۱۷۵۶</b><span></span><div><h3>تعقیب در آمریکای شمالی</h3><p>درگیری‌ها شدت می‌گیرند و مسیر شی با شخصیت‌های مهم دیگری از دنیای اساسینز کرید پیوند می‌خورد.</p></div></div>
+ </div>
+ <p class="timeline-note">تاریخ‌ها و ترتیب رویدادها بر اساس روایت درون بازی خلاصه شده‌اند؛ این بخش جایگزین تاریخ‌نگاری مستقل رویدادهای واقعی نیست.</p>
+</section>
+<section class="gallery section-pad">
+ <div class="section-heading reveal"><div><span class="eyebrow">۰۶ / گالری پرونده</span><h2>چشم‌اندازهای <em>تاریک</em></h2></div><p>برای مشاهده هر تصویر، روی آن کلیک کن.</p></div>
+ <div class="gallery-grid">
+  <button class="gallery-shot g1 reveal" data-image="rogue_02.webp"><img src="rogue_02.webp" alt="شی در تاریکی"><span>01 / THE RENEGADE</span></button>
+  <button class="gallery-shot g2 reveal" data-image="rogue_04.webp"><img src="rogue_04.webp" alt="کشتی سرخ"><span>02 / OPEN WATERS</span></button>
+  <button class="gallery-shot g3 reveal" data-image="rogue_05.webp"><img src="rogue_05.webp" alt="یخ‌های شمال"><span>03 / THE ICE</span></button>
+  <button class="gallery-shot g4 reveal" data-image="rogue_06.webp"><img src="rogue_06.webp" alt="شی کورمک"><span>04 / THE MAN</span></button>
+  <button class="gallery-shot g5 reveal" data-image="rogue_07.webp"><img src="rogue_07.webp" alt="شهر"><span>05 / THE CITY</span></button>
+  <button class="gallery-shot g6 reveal" data-image="rogue_08.webp"><img src="rogue_08.webp" alt="مرز یخی"><span>06 / FRONTIER</span></button>
+ </div>
+</section>
+<section class="closing">
+ <div class="closing-symbol"><img src="rogue_01.webp" alt="نشان روگ"></div>
+ <p class="eyebrow">THE CREED IS NOT THE TRUTH</p><h2>همه‌چیز از یک <em>پرسش</em> شروع شد.</h2><p>اگر حقیقت با باور تو در تضاد باشد، کدام را انتخاب می‌کنی؟</p>
+ <a href="#home" class="primary-btn">بازگشت به ابتدای پرونده ↑</a>
+</section>
+</main>
+<footer><div class="footer-brand">DINOWEB <b>— ROGUE ARCHIVE</b></div><p>این وب‌سایت یک پروژه هواداری و غیررسمی است و وابستگی‌ای به Ubisoft ندارد. نام‌ها و دارایی‌های متعلق به بازی، متعلق به صاحبان حقوق آن‌ها هستند.</p><strong>@کلیه حقوق این سایت متعلق به تیم برنامه نویسی DinoWeb می‌باشد.</strong><span>BUILT IN THE SHADOWS · 2026</span></footer>
+<div class="lightbox" id="lightbox" aria-hidden="true"><button id="closeLightbox" aria-label="بستن">×</button><img id="lightboxImage" src="" alt="نمای بزرگ تصویر"></div>
+<div class="blade-cursor" id="bladeCursor"></div><div class="sound-toast" id="soundToast">صدای محیط فعال شد</div>
+</body></html>

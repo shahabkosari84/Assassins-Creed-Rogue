@@ -1,0 +1,20 @@
+(()=>{'use strict';
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const progress=$('#progressBar');
+function scrollFX(){const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(max>0?scrollY/max*100:0)+'%'}
+addEventListener('scroll',scrollFX,{passive:true});scrollFX();
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.09});
+$$('.reveal').forEach(el=>observer.observe(el));
+const menu=$('#menuToggle'),nav=$('#mainNav');menu.addEventListener('click',()=>nav.classList.toggle('open'));$$('nav a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+const lightbox=$('#lightbox'),lightImg=$('#lightboxImage');
+$$('.gallery-shot').forEach(btn=>btn.addEventListener('click',()=>{lightImg.src=btn.dataset.image;lightbox.classList.add('open');lightbox.setAttribute('aria-hidden','false')}));
+function closeLightbox(){lightbox.classList.remove('open');lightbox.setAttribute('aria-hidden','true');lightImg.src=''}
+$('#closeLightbox').addEventListener('click',closeLightbox);lightbox.addEventListener('click',e=>{if(e.target===lightbox)closeLightbox()});addEventListener('keydown',e=>{if(e.key==='Escape')closeLightbox()});
+const cursor=$('#bladeCursor');if(matchMedia('(pointer:fine)').matches){addEventListener('mousemove',e=>{cursor.style.left=e.clientX+'px';cursor.style.top=e.clientY+'px';cursor.style.opacity='1'});addEventListener('mouseout',e=>{if(!e.relatedTarget)cursor.style.opacity='0'});$$('a,button').forEach(el=>{el.addEventListener('mouseenter',()=>{cursor.style.width='34px';cursor.style.height='34px'});el.addEventListener('mouseleave',()=>{cursor.style.width='22px';cursor.style.height='22px'})})}
+const canvas=$('#particles'),ctx=canvas.getContext('2d');let w,h,dpr,embers=[];function resize(){dpr=Math.min(devicePixelRatio||1,2);w=innerWidth;h=innerHeight;canvas.width=w*dpr;canvas.height=h*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);embers=Array.from({length:Math.min(75,Math.floor(w/17))},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*1.6+.3,v:Math.random()*.35+.12,a:Math.random()*.55+.12,drift:(Math.random()-.5)*.35}))}resize();addEventListener('resize',resize);
+let last=0;function animate(t){if(t-last>28){ctx.clearRect(0,0,w,h);for(const p of embers){p.y-=p.v;p.x+=p.drift;if(p.y<-5){p.y=h+5;p.x=Math.random()*w}if(p.x<-5)p.x=w+5;if(p.x>w+5)p.x=-5;ctx.beginPath();ctx.fillStyle=`rgba(190,55,53,${p.a})`;ctx.shadowBlur=8;ctx.shadowColor='#a51b2b';ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fill()}last=t}requestAnimationFrame(animate)}requestAnimationFrame(animate);
+// Optional atmospheric sound: synthesized only after explicit user action.
+let audioCtx=null,oscillators=[],soundOn=false;const soundBtn=$('#soundToggle'),soundLabel=$('#soundLabel'),toast=$('#soundToast');
+function toastMsg(msg){toast.textContent=msg;toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),1900)}
+soundBtn.addEventListener('click',async()=>{if(!soundOn){const AC=window.AudioContext||window.webkitAudioContext;if(!AC){toastMsg('مرورگر از صدای محیط پشتیبانی نمی‌کند');return}audioCtx=new AC();await audioCtx.resume();const master=audioCtx.createGain();master.gain.value=.018;master.connect(audioCtx.destination);[55,82.4].forEach((freq,i)=>{const osc=audioCtx.createOscillator(),gain=audioCtx.createGain();osc.type=i?'triangle':'sine';osc.frequency.value=freq;gain.gain.value=i?.23:.5;osc.connect(gain);gain.connect(master);osc.start();oscillators.push(osc)});soundOn=true;soundBtn.classList.add('active');soundLabel.textContent='صدای محیط: روشن';toastMsg('صدای مینیمال محیط فعال شد')}else{oscillators.forEach(o=>{try{o.stop()}catch(e){}});oscillators=[];if(audioCtx){audioCtx.close();audioCtx=null}soundOn=false;soundBtn.classList.remove('active');soundLabel.textContent='صدای محیط: خاموش';toastMsg('صدای محیط خاموش شد')}});
+})();
